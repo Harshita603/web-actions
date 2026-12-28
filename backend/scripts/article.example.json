@@ -1,0 +1,9 @@
+{
+  "title": "Your article title",
+  "slug": "your-article-title",
+  "excerpt": "One or two sentences shown on the blog list and in search results.",
+  "content": "Opening paragraph.\n\n## First section\n\nText with a [link](/services/seo).",
+  "category": "SEO",
+  "author": "Author name",
+  "status": "draft"
+}
